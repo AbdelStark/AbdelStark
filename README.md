@@ -1,7 +1,7 @@
 <h1 align="center">Abdel</h1>
-<p align="center"><strong>Head of Applied AI &amp; Verifiable Intelligence — StarkWare</strong></p>
-<p align="center">World models · AI safety · verifiable computation.<br/>
-Closing the gap between what autonomous systems <em>claim</em> and what can be <em>proven</em>.</p>
+<p align="center"><strong>Director of Research Partnerships &amp; Standards, <a href="https://lucidcomputing.ai">Lucid Computing</a></strong></p>
+<p align="center">AI verification · open source · standards · world models<br/>
+Closing the gap between what AI systems <em>claim</em> and what can be <em>verified</em>.</p>
 
 <p align="center">
   <a href="https://x.com/AbdelStark"><img src="https://img.shields.io/badge/@AbdelStark-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter"></a>
@@ -12,18 +12,33 @@ Closing the gap between what autonomous systems <em>claim</em> and what can be <
 </p>
 
 <p align="center">
-  <a href="https://starkware.co"><img src="https://img.shields.io/badge/StarkWare-Current-4C6FFF?style=for-the-badge" alt="StarkWare"></a>
+  <a href="https://lucidcomputing.ai"><img src="https://img.shields.io/badge/Lucid_Computing-Current-1F2A44?style=for-the-badge" alt="Lucid Computing"></a>
+  <a href="https://starkware.co"><img src="https://img.shields.io/badge/StarkWare-Alumni-4C6FFF?style=for-the-badge" alt="StarkWare"></a>
   <a href="https://eips.ethereum.org/EIPS/eip-1559"><img src="https://img.shields.io/badge/EIP--1559-Co--author-6C47FF?style=for-the-badge" alt="EIP-1559"></a>
 </p>
 
 ---
 
-## What I do
+## Now
 
-- Co-author and technical champion of **[EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)** — the fee-market mechanism now securing Ethereum mainnet.
-- **Head of Applied AI & Verifiable Intelligence at [StarkWare](https://starkware.co)** — applying STARK proofs to AI integrity, inference, and settlement.
-- Former **Ethereum protocol engineer** (ConsenSys / PegaSys). 15+ years shipping production systems across payments, embedded security, cryptography, and blockchain.
+I joined **[Lucid Computing](https://lucidcomputing.ai)** as Director of Research Partnerships & Standards ([announcement](https://x.com/AbdelStark/status/2118009239981494280)). My job: foster open source collaboration across the AI verification ecosystem, between the many teams working on adjacent pieces of the same problem.
+
+Where I focus:
+
+- ZK for provable inference
+- Proof of exhaustion schemes
+- Workload classification
+- Hardware roots of trust, TEEs, hardware formal verification
+- Formal verification
+
+Working on any of these? I would love to connect: [DMs open on X](https://x.com/AbdelStark).
+
+## Background
+
+- Co-author and technical champion of **[EIP-1559](https://eips.ethereum.org/EIPS/eip-1559)**, the fee-market mechanism now securing Ethereum mainnet.
+- 4+ years at **[StarkWare](https://starkware.co)**: Head of Ecosystem, then Head of Applied AI & Verifiable Intelligence (STARK proofs applied to AI integrity, inference, and settlement).
 - Originated **[Kakarot](https://github.com/kkrt-labs/kakarot)** (zkEVM in Cairo) and **[Madara](https://github.com/keep-starknet-strange/madara)** (Starknet sequencer) from zero; both now run with independent teams. Bootstrapped 15+ open-source projects and grew the Starknet developer ecosystem to thousands.
+- Former **Ethereum protocol engineer** (ConsenSys / PegaSys). 15+ years shipping production systems across payments, embedded security, cryptography, and blockchain.
 - Co-inventor, French patent **FR 2 996 663 A1**.
 
 The question that drives the current work:
@@ -36,11 +51,11 @@ The question that drives the current work:
 
 Peer-reproducible reports and preprints. Full record on **[ORCID](https://orcid.org/0009-0006-9640-9194)**.
 
-- **Toward High-Assurance AI: Safety by Design for Autonomous Systems** (2026) — A framework for treating verification as a first-class system property rather than a post-hoc add-on. → [`10.5281/zenodo.20512718`](https://doi.org/10.5281/zenodo.20512718)
-- **CodeLeWM: A Reproducible, Claim-Gated Code World-Model Study with Negative Action-Use Results and a Narrow Downstream Reranking Slice** (2026) — We study whether a JEPA-style latent code world-model can rerank candidate program edits without executing them, scoring candidates by predicted latent transitions rather than by generating patches. → [`10.5281/zenodo.20630120`](https://zenodo.org/records/20630120) · code: [`CodeLeWM`](https://github.com/AbdelStark/CodeLeWM)
-- **Frozen-Backbone JEPA-Style Probes on HAM10000** (2026) — A nine-experiment ablation testing whether a latent predictor over a *frozen* vision encoder generalises on a leakage-controlled dermoscopy proxy; published with a full pretraining-contamination audit and an explicit "what is not yet claimed" boundary. → [`10.5281/zenodo.20556968`](https://doi.org/10.5281/zenodo.20556968) · code: [`derma-jepa`](https://github.com/AbdelStark/derma-jepa)
-- **Patch-Token Geometry of Four Released Vision Encoders** (2026) — A multi-dataset artifact study comparing the patch-token representation geometry of DINOv2, I-JEPA, V-JEPA 2, and EUPE. → [`10.5281/zenodo.20048509`](https://doi.org/10.5281/zenodo.20048509) · code: [`latent-inspector`](https://github.com/AbdelStark/latent-inspector)
-- **The Half-Life of Trust** (2026) — Why durable AI verification needs mathematics-rooted, post-quantum foundations rather than hardware-rooted trust (TEEs). → [`10.5281/zenodo.19682195`](https://doi.org/10.5281/zenodo.19682195)
+- **Toward High-Assurance AI: Safety by Design for Autonomous Systems** (2026). A framework for treating verification as a first-class system property rather than a post-hoc add-on. → [`10.5281/zenodo.20512718`](https://doi.org/10.5281/zenodo.20512718)
+- **CodeLeWM: A Reproducible, Claim-Gated Code World-Model Study with Negative Action-Use Results and a Narrow Downstream Reranking Slice** (2026). We study whether a JEPA-style latent code world-model can rerank candidate program edits without executing them, scoring candidates by predicted latent transitions rather than by generating patches. → [`10.5281/zenodo.20630120`](https://zenodo.org/records/20630120) · code: [`CodeLeWM`](https://github.com/AbdelStark/CodeLeWM)
+- **Frozen-Backbone JEPA-Style Probes on HAM10000** (2026). A nine-experiment ablation testing whether a latent predictor over a *frozen* vision encoder generalises on a leakage-controlled dermoscopy proxy; published with a full pretraining-contamination audit and an explicit "what is not yet claimed" boundary. → [`10.5281/zenodo.20556968`](https://doi.org/10.5281/zenodo.20556968) · code: [`derma-jepa`](https://github.com/AbdelStark/derma-jepa)
+- **Patch-Token Geometry of Four Released Vision Encoders** (2026). A multi-dataset artifact study comparing the patch-token representation geometry of DINOv2, I-JEPA, V-JEPA 2, and EUPE. → [`10.5281/zenodo.20048509`](https://doi.org/10.5281/zenodo.20048509) · code: [`latent-inspector`](https://github.com/AbdelStark/latent-inspector)
+- **The Half-Life of Trust** (2026). Why durable AI verification needs mathematics-rooted, post-quantum foundations. → [`10.5281/zenodo.19682195`](https://doi.org/10.5281/zenodo.19682195)
 
 ---
 
@@ -52,9 +67,9 @@ Peer-reproducible reports and preprints. Full record on **[ORCID](https://orcid.
 |---|---|
 | [worldforge](https://github.com/AbdelStark/worldforge) | Testable world-model workflows for physical-AI systems: providers, planning, evaluation, benchmarking, and diagnostics. |
 | [ProvableWorldModel](https://github.com/AbdelStark/ProvableWorldModel) | A commit-and-audit proof system for deterministic, quantized inference of a JEPA-style world model (LeWorldModel). |
-| [Lensemble](https://github.com/AbdelStark/Lensemble) | Federated, end-to-end JEPA world models trained across mutually-distrusting data silos — with a roadmap to STARK-based proof of each participant's contribution. |
+| [Lensemble](https://github.com/AbdelStark/Lensemble) | Federated, end-to-end JEPA world models trained across mutually-distrusting data silos, with a roadmap to STARK-based proof of each participant's contribution. |
 | [GenoLeWM](https://github.com/AbdelStark/GenoLeWM) | Action-conditioned JEPA world model for genomic edits: treat a DNA edit as an *action* over a frozen DNA encoder and predict the latent outcome. |
-| [CodeLeWM](https://github.com/AbdelStark/CodeLeWM) | Latent transition models over code edits — a scorer/reranker for candidate patches, not a generator. Published as infrastructure plus an honest negative result. |
+| [CodeLeWM](https://github.com/AbdelStark/CodeLeWM) | Latent transition models over code edits: a scorer/reranker for candidate patches, not a generator. Published as infrastructure plus an honest negative result. |
 | [derma-jepa](https://github.com/AbdelStark/derma-jepa) | Frozen-backbone JEPA-style probes on HAM10000: can a latent predictor distinguish stable lesions from changing ones under nuisance variation? Contamination-audited. |
 | [gpc_rs](https://github.com/AbdelStark/gpc_rs) | Generative robot policies in Rust: diffusion policy + world model + evaluator. |
 | [asimov-sim-lab](https://github.com/AbdelStark/asimov-sim-lab) | Schema-backed inspection, validation, and deterministic evidence packaging for the Asimov v1 MuJoCo humanoid model. |
@@ -107,7 +122,7 @@ Deployment is moving faster than the verification layer. That gap is the work.
 
 | Project | What it is |
 |---|---|
-| [parler](https://github.com/AbdelStark/parler) | Multilingual voice intelligence on Mistral Voxtral — structured decision logs from French/English meetings. |
+| [parler](https://github.com/AbdelStark/parler) | Multilingual voice intelligence on Mistral Voxtral: structured decision logs from French/English meetings. |
 
 ---
 
@@ -130,7 +145,7 @@ Deployment is moving faster than the verification layer. That gap is the work.
 ## Earlier work
 
 <details>
-<summary><strong>Hellhound</strong> — applied cryptography / blind computation (2018)</summary>
+<summary><strong>Hellhound</strong>: applied cryptography / blind computation (2018)</summary>
 <br>
 
 I co-founded [Hellhound](https://github.com/ConsenSys/hellhound) inside ConsenSys R&D: a decentralized blind-computation platform for running programs over homomorphically encrypted inputs without exposing the data to the network.
