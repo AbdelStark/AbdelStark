@@ -21,7 +21,7 @@ Closing the gap between what AI systems <em>claim</em> and what can be <em>verif
 
 ## Now
 
-I joined **[Lucid Computing](https://lucidcomputing.ai)** as Director of Research Partnerships & Standards ([announcement](https://x.com/AbdelStark/status/2118009239981494280)). My job: foster open source collaboration across the AI verification ecosystem, between the many teams working on adjacent pieces of the same problem.
+I joined **[Lucid Computing](https://lucidcomputing.ai)** as Director of Research Partnerships & Standards. My main priority: foster open source collaboration across the AI verification ecosystem, between the many teams working on adjacent pieces of the same problem.
 
 Where I focus:
 
@@ -31,7 +31,7 @@ Where I focus:
 - Hardware roots of trust, TEEs, hardware formal verification
 - Formal verification
 
-Working on any of these? I would love to connect: [DMs open on X](https://x.com/AbdelStark).
+Working on any of these? I would love to connect: [DMs open on X](https://x.com/AbdelStark), email me at: `abdel@lucidcomputing.ai`, [DM me on Linkedin](https://www.linkedin.com/in/0xabdelstark/).
 
 ## Background
 
@@ -39,7 +39,6 @@ Working on any of these? I would love to connect: [DMs open on X](https://x.com/
 - 4+ years at **[StarkWare](https://starkware.co)**: Head of Ecosystem, then Head of Applied AI & Verifiable Intelligence (STARK proofs applied to AI integrity, inference, and settlement).
 - Originated **[Kakarot](https://github.com/kkrt-labs/kakarot)** (zkEVM in Cairo) and **[Madara](https://github.com/keep-starknet-strange/madara)** (Starknet sequencer) from zero; both now run with independent teams. Bootstrapped 15+ open-source projects and grew the Starknet developer ecosystem to thousands.
 - Former **Ethereum protocol engineer** (ConsenSys / PegaSys). 15+ years shipping production systems across payments, embedded security, cryptography, and blockchain.
-- Co-inventor, French patent **FR 2 996 663 A1**.
 
 The question that drives the current work:
 
