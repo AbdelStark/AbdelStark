@@ -52,7 +52,7 @@ Alongside ecosystem work, I still test ideas in code:
 
 ## 🩸 Blood Arc
 
-Open-source projects written in [Blood](https://blood-lang.org/), a systems language with algebraic effects and linear ownership, each designed around a Lean 4 specification. All five are pre-alpha and under active construction:
+Open-source projects written in [Blood](https://blood-lang.org/), a systems language with algebraic effects and linear ownership, each designed around a Lean 4 specification. All five are pre-alpha and under active construction. [Open the lab](https://abdelstark.github.io/blood-arc/) to try an experiment from each one in your browser ([source](https://github.com/AbdelStark/blood-arc)):
 
 | Project | What it is |
 |---|---|
