@@ -50,6 +50,18 @@ Alongside ecosystem work, I still test ideas in code:
 | [zigrad](https://github.com/AbdelStark/zigrad) | Zig deep-learning framework with an independent Zig port of CommitLLM interoperable with LambdaClass's Rust prover. |
 | [awesome-ai-safety](https://github.com/AbdelStark/awesome-ai-safety) | Curated map of AI safety tooling: verification, formal methods, zkML, interpretability, red teaming, and governance. |
 
+## 🩸 Blood Arc
+
+Open-source projects written in [Blood](https://blood-lang.org/), a systems language with algebraic effects and linear ownership, each designed around a Lean 4 specification. All five are pre-alpha and under active construction:
+
+| Project | What it is |
+|---|---|
+| [sanguine](https://github.com/AbdelStark/sanguine) | Clean-room post-quantum cryptography library targeting ML-KEM, ML-DSA, SLH-DSA, and SHRINCS, with no unsafe code and no foreign bindings. |
+| [bloodline](https://github.com/AbdelStark/bloodline) | Deterministic simulation testing for distributed protocols, designed to replay any failure exactly from a seed and a small config. |
+| [bloodtorch](https://github.com/AbdelStark/bloodtorch) | Tensor and neural-network inference library with a PyTorch-style API, built to run Llama and Qwen2 checkpoints on CPU and in the browser. |
+| [hemoterm](https://github.com/AbdelStark/hemoterm) | Terminal interface and small coding agent, designed around approved, undoable edits, branching sessions, and sandboxed extensions. |
+| [hematome](https://github.com/AbdelStark/hematome) | Capability-safe, deterministic WebAssembly sandbox, designed for fuel-bounded runs, host access only through granted capabilities, and offline replay. |
+
 ## Research & writing
 
 Preprints and technical reports. Full record on [ORCID](https://orcid.org/0009-0006-9640-9194).
